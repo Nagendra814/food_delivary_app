@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "name": "Spice Hub",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80",
+    "menu": [
+      {
+        "id": 101,
+        "name": "Chicken Biryani",
+        "price": 180,
+        "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": 102,
+        "name": "Paneer Butter Masala",
+        "price": 150,
+        "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2020/01/paneer-butter-masala-5.jpg"
+      },
+      {
+        "id": 103,
+        "name": "Tandoori Roti",
+        "price": 20,
+        "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=800&q=80"
+      }
+    ]
+  },
+
+  {
+    "id": 2,
+    "name": "Pizza Town",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/f_auto,q_auto,fl_lossy/RX_THUMBNAIL/IMAGES/VENDOR/2024/10/11/8ee32546-4d59-4d7b-b0c3-1b3607d28045_971245.jpg",
+    "menu": [
+      {
+        "id": 201,
+        "name": "Margherita Pizza",
+        "price": 250,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX2w-6ljxAJtEImAJ4zBsRnou1CoSAVmgvQw&s"
+      },
+      {
+        "id": 202,
+        "name": "Pepperoni Pizza",
+        "price": 320,
+        "image": "https://www.cobsbread.com/us/wp-content//uploads/2022/09/Pepperoni-pizza-850x630-1.png"
+      },
+      {
+        "id": 203,
+        "name": "Veggie Delight Pizza",
+        "price": 280,
+        "image": "https://recipefund.com/wp-content/uploads/jet-form-builder/f133c249d4a29961d2fd87ee9713e9c1/2023/08/Vegie-Deight-Pizza.png"
+      }
+    ]
+  },
+
+  {
+    "id": 3,
+    "name": "Burger Palace",
+    "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80",
+    "menu": [
+      {
+        "id": 301,
+        "name": "Classic Beef Burger",
+        "price": 220,
+        "image": "https://www.eatingwell.com/thmb/UY5N-tQKYgA91XJBwiolc_1nbJ0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/3757723-7c4020ccc47240138323b9bc5b730e8d.jpg"
+      },
+      {
+        "id": 302,
+        "name": "Cheese Burger",
+        "price": 200,
+        "image": "https://www.shutterstock.com/image-photo/juicy-double-cheeseburger-studio-shot-600nw-2572134091.jpg"
+      },
+      {
+        "id": 303,
+        "name": "Veg Crispy Burger",
+        "price": 160,
+        "image": "https://jeyporedukaan.in/wp-content/uploads/2022/09/images-21.jpeg"
+      }
+    ]
+  },
+
+  {
+    "id": 4,
+    "name": "Noodle House",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYumkVuKa4esuoHhOk4o4oweiH0yekAM-F5g&s",
+    "menu": [
+      {
+        "id": 401,
+        "name": "Veg Hakka Noodles",
+        "price": 140,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8QmnRyLKIOqyKHyqsjGr8DPltNiWrYMDGlA&s"
+      },
+      {
+        "id": 402,
+        "name": "Chicken Chow Mein",
+        "price": 170,
+        "image": "https://knifeandsoul.com/wp-content/uploads/2023/10/chicken_chow_mein_recipe_card_1.jpg"
+      },
+      {
+        "id": 403,
+        "name": "Schezwan Noodles",
+        "price": 160,
+        "image": "https://www.cookwithmanali.com/wp-content/uploads/2021/08/Schezwan-Noodles-500x500.jpg"
+      }
+    ]
+  },
+
+  {
+    "id": 5,
+    "name": "Sweet Bliss",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80",
+    "menu": [
+      {
+        "id": 501,
+        "name": "Chocolate Cake",
+        "price": 120,
+        "image": "https://api.floraindia.com/upload/x8i2a54tpp1754035623750.webp"
+      },
+      {
+        "id": 502,
+        "name": "Strawberry Cupcake",
+        "price": 80,
+        "image": "https://www.sugarandsoul.co/wp-content/uploads/2022/05/strawberry-shortcake-cupcakes-5-500x500.jpg"
+      },
+      {
+        "id": 503,
+        "name": "Blueberry Muffin",
+        "price": 90,
+        "image": "https://wildernesswife.com/wp-content/uploads/2023/09/jordan_marsh_blueberry_muffin1.jpg"
+      }
+    ]
+  },
+
+  {
+    "id": 6,
+    "name": "South Indian Delights",
+    "image": "https://i.ytimg.com/vi/CCab5oh0ZOc/maxresdefault.jpg",
+    "menu": [
+      {
+        "id": 601,
+        "name": "Masala Dosa",
+        "price": 90,
+        "image": "https://i.ytimg.com/vi/CCab5oh0ZOc/maxresdefault.jpg"
+      },
+      {
+        "id": 602,
+        "name": "Idli Sambar",
+        "price": 60,
+        "image": "https://www.shutterstock.com/image-photo/traditional-breakfast-south-india-idly-260nw-2460311521.jpg"
+      },
+      {
+        "id": 603,
+        "name": "Vada",
+        "price": 40,
+        "image": "https://c.ndtvimg.com/2023-09/u113o4r_medu-vada_625x300_06_September_23.jpg"
+      }
+    ]
+  }
+]
